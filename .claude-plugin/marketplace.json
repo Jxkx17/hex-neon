@@ -1,0 +1,5 @@
+{
+  "name": "hex-neon",
+  "owner": { "name": "Jxkx17" },
+  "plugins": [{ "name": "hex-neon", "source": "./" }]
+}
