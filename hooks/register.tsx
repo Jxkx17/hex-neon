@@ -56,6 +56,8 @@ export const register: Register = on => {
     return (
       <Svg
         source={SCENE}
+        // Sans ce drapeau, l'app de bureau dessine le SVG comme une image fixe.
+        isInteractive
         alt="Une aurore boréale verte et violette ondule au-dessus d'un lac gelé, sous un ciel où passent des étoiles filantes"
       />
     )
