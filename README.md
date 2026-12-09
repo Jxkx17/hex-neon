@@ -27,3 +27,13 @@ Dans l'application de bureau, où `/plugin` ne fonctionne pas : cliquez sur + à
 - `hooks/register.tsx` : applique la palette et dessine le fond.
 - `hooks/scene.ts` : le dessin SVG animé du fond.
 - `hooks/make-colors.js` : l'outil de Claude Code qui construit la palette complète à partir de quelques couleurs.
+
+## Vérifier
+
+Les types sont écrits par Claude Code dans `.claude-plugin/types/` au chargement du mod : ouvrez une session Claude Code dans ce dossier au moins une fois avant.
+
+```
+npm install
+npm run typecheck
+npm test
+```

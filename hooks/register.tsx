@@ -5,7 +5,7 @@ import { SCENE } from './scene'
 
 // Bleu nuit et néon cyan, d'après le fond d'écran « hexagon grid blue ».
 // Une scène sombre : le thème ne donne que le mode sombre.
-const { theme, problems } = makeColors({
+export const { theme, problems } = makeColors({
   label: 'Hex Neon',
   only: 'dark',
   roles: {
@@ -21,7 +21,6 @@ const { theme, problems } = makeColors({
         'surface-0': '#050a18',
         'surface-1': '#081329',
         'surface-2': '#0a1a33',
-        'surface-3': '#0c203d',
         'text-primary': '#e6f6ff',
         'text-secondary': '#b4d3e8',
         'text-muted': '#8fb2cc',
