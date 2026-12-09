@@ -1,2 +1,3 @@
 .factory-shots/
 .env
+node_modules/
